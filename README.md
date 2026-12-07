@@ -308,6 +308,8 @@ The documentation goes deeper into:
 - Building custom record formats
 - Testing logging behavior
 
+The [TLA+ queue example](Examples/QueueTrace) shows how to capture a Swift state machine with `SessionLogger` and check its trace against a formal model.
+
 To generate the docs locally from the repository root:
 
 ```bash
